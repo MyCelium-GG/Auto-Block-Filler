@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "ほかのホットバーのスロットからも補充します（インベントリは常に探します）。",
   "autoblockrefiller.config.refillItems": "アイテムも補充",
   "autoblockrefiller.config.refillItems.desc": "雪玉、エンダーパール、ロケット花火、骨粉など右クリックで使うアイテムも補充します。",
+  "autoblockrefiller.config.shulkerBoxes": "シュルカーボックス",
+  "autoblockrefiller.config.shulkerBoxes.desc": "ばらのスタックがなくなったら、インベントリに入れているシュルカーボックスから補充します。",
   "autoblockrefiller.config.refillSound": "補充の音",
   "autoblockrefiller.config.refillSound.desc": "補充されたとき、そのプレイヤーにだけ小さな音を鳴らします。",
   "autoblockrefiller.config.runningLowWarning": "残り少ない通知",

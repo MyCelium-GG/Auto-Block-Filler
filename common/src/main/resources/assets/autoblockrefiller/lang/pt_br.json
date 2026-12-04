@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Também pegar de outros espaços da barra rápida (o inventário sempre é verificado).",
   "autoblockrefiller.config.refillItems": "Reabastecer itens",
   "autoblockrefiller.config.refillItems.desc": "Também reabastecer itens gastos com o botão direito, como bolas de neve, pérolas do Ender, foguetes e farinha de osso.",
+  "autoblockrefiller.config.shulkerBoxes": "Caixas de shulker",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Quando não sobrar nenhuma pilha solta, reabastece a partir de uma caixa de shulker no seu inventário.",
   "autoblockrefiller.config.refillSound": "Som de reabastecimento",
   "autoblockrefiller.config.refillSound.desc": "Tocar um som baixo, só para esse jogador, quando um espaço é reabastecido.",
   "autoblockrefiller.config.runningLowWarning": "Aviso de estoque baixo",

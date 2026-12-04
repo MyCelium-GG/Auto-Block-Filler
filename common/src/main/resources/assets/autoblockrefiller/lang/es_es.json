@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Rellenar también desde otros huecos de la barra rápida (el inventario siempre se revisa).",
   "autoblockrefiller.config.refillItems": "Rellenar objetos",
   "autoblockrefiller.config.refillItems.desc": "Rellenar también objetos que se gastan con clic derecho, como bolas de nieve, perlas de Ender, cohetes y polvo de hueso.",
+  "autoblockrefiller.config.shulkerBoxes": "Cajas de shulker",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Cuando no quede ningún montón suelto, rellena desde una caja de shulker que lleves en el inventario.",
   "autoblockrefiller.config.refillSound": "Sonido de relleno",
   "autoblockrefiller.config.refillSound.desc": "Reproducir un sonido suave, solo para ese jugador, al rellenar un hueco.",
   "autoblockrefiller.config.runningLowWarning": "Aviso de pocas reservas",

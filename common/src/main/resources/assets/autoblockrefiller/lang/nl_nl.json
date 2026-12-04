@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Ook bijvullen uit andere vakjes van de snelbalk (de inventaris wordt altijd doorzocht).",
   "autoblockrefiller.config.refillItems": "Voorwerpen bijvullen",
   "autoblockrefiller.config.refillItems.desc": "Ook voorwerpen bijvullen die je met rechtsklik opmaakt, zoals sneeuwballen, enderparels, vuurpijlen en bottenmeel.",
+  "autoblockrefiller.config.shulkerBoxes": "Shulkerdozen",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Als er geen losse stapel meer is, wordt bijgevuld uit een shulkerdoos in je inventaris.",
   "autoblockrefiller.config.refillSound": "Bijvulgeluid",
   "autoblockrefiller.config.refillSound.desc": "Een zacht geluid, alleen voor die speler, als een vakje wordt bijgevuld.",
   "autoblockrefiller.config.runningLowWarning": "Melding bij weinig voorraad",

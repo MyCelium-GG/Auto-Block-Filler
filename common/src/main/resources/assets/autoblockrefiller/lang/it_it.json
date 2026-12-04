@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Prendi anche da altri slot della barra rapida (l'inventario viene sempre controllato).",
   "autoblockrefiller.config.refillItems": "Riempi oggetti",
   "autoblockrefiller.config.refillItems.desc": "Riempi anche gli oggetti usati col tasto destro, come palle di neve, perle di Ender, razzi e farina d'ossa.",
+  "autoblockrefiller.config.shulkerBoxes": "Scatole shulker",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Quando non resta nessuna pila sciolta, ricarica da una scatola shulker che porti nell'inventario.",
   "autoblockrefiller.config.refillSound": "Suono di riempimento",
   "autoblockrefiller.config.refillSound.desc": "Un suono leggero, solo per quel giocatore, quando uno slot viene riempito.",
   "autoblockrefiller.config.runningLowWarning": "Avviso di scorte basse",

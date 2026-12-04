@@ -20,6 +20,9 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.core.NonNullList;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.item.component.ItemContainerContents;
 
 /** Headless tests for the refill brain over a fake container. */
 class RefillBrainTest {
@@ -27,6 +30,7 @@ class RefillBrainTest {
     static Item STONE;
     static Item SNOWBALL;
     static Item EGG;
+    static Item SHULKER;
 
     @BeforeAll
     static void bootstrap() {
@@ -43,6 +47,8 @@ class RefillBrainTest {
         EGG = Items.EGG;
         SNOWBALL.builtInRegistryHolder().bindComponents(DataComponentMap.EMPTY);
         EGG.builtInRegistryHolder().bindComponents(DataComponentMap.EMPTY);
+        SHULKER = Items.SHULKER_BOX;
+        SHULKER.builtInRegistryHolder().bindComponents(DataComponentMap.EMPTY);
     }
 
     private static ItemStack stackOf(Item item, int count) {
@@ -222,5 +228,83 @@ class RefillBrainTest {
         assertEquals(2, RefillBrain.countLeft(inv, 0, stackOf(DIRT, 1), true, false));
         assertEquals(3, RefillBrain.countLeft(inv, 0, stackOf(DIRT, 1), true, true));
         assertEquals(0, RefillBrain.countLeft(inv, 0, stackOf(SNOWBALL, 1), false, true));
+    }
+
+    /**
+     * A shulker box holding {@code stacks} in its first slots. Single items only: the headless registries
+     * give items no max stack size, so bigger stacks would not survive the box's own validation.
+     */
+    private static ItemStack shulkerWith(ItemStack... stacks) {
+        ItemStack box = stackOf(SHULKER, 1);
+        box.set(DataComponents.CONTAINER, ItemContainerContents.fromItems(List.of(stacks)));
+        return box;
+    }
+
+    private static NonNullList<ItemStack> inside(ItemStack box) {
+        return RefillBrain.contents(box);
+    }
+
+    @Test
+    void refillsFromShulkerWhenNoLooseStackIsLeft() {
+        FakeContainer inv = playerLike();
+        inv.set(20, shulkerWith(stackOf(STONE, 1), stackOf(DIRT, 1), stackOf(DIRT, 1)));
+        assertTrue(RefillBrain.refillSlot(inv, 3, stackOf(DIRT, 1), true, false, true));
+        assertTrue(inv.getItem(3).is(DIRT));
+        NonNullList<ItemStack> left = inside(inv.getItem(20));
+        assertTrue(left.get(0).is(STONE));
+        assertTrue(left.get(1).isEmpty());
+        assertTrue(left.get(2).is(DIRT));
+    }
+
+    @Test
+    void looseStacksGoBeforeShulkers() {
+        FakeContainer inv = playerLike();
+        inv.set(15, stackOf(DIRT, 10));
+        inv.set(20, shulkerWith(stackOf(DIRT, 1)));
+        assertTrue(RefillBrain.refillSlot(inv, 3, stackOf(DIRT, 1), true, false, true));
+        assertEquals(10, inv.getItem(3).getCount());
+        assertTrue(inside(inv.getItem(20)).get(0).is(DIRT));
+    }
+
+    @Test
+    void shulkersOnlyWhenTurnedOn() {
+        FakeContainer inv = playerLike();
+        inv.set(20, shulkerWith(stackOf(DIRT, 1)));
+        assertFalse(RefillBrain.refillSlot(inv, 3, stackOf(DIRT, 1), true, false, false));
+        assertFalse(RefillBrain.refillSlot(inv, 3, stackOf(DIRT, 1), true, false));
+        assertTrue(inside(inv.getItem(20)).get(0).is(DIRT));
+    }
+
+    @Test
+    void shulkerInTheHotbarCountsToo() {
+        FakeContainer inv = playerLike();
+        inv.set(7, shulkerWith(stackOf(DIRT, 1)));
+        assertTrue(RefillBrain.refillSlot(inv, 3, stackOf(DIRT, 1), true, false, true));
+        assertTrue(inv.getItem(3).is(DIRT));
+        assertTrue(inside(inv.getItem(7)).get(0).isEmpty());
+    }
+
+    @Test
+    void itemsInShulkersStillMatchExactly() {
+        FakeContainer inv = playerLike();
+        inv.set(20, shulkerWith(stackOf(EGG, 1)));
+        assertFalse(RefillBrain.refillSlot(inv, 0, stackOf(SNOWBALL, 1), false, false, true));
+        assertTrue(RefillBrain.refillSlot(inv, 0, stackOf(EGG, 1), false, false, true));
+    }
+
+    @Test
+    void countsStacksWaitingInShulkers() {
+        FakeContainer inv = playerLike();
+        inv.set(15, stackOf(DIRT, 10));
+        inv.set(20, shulkerWith(stackOf(DIRT, 1), stackOf(DIRT, 1)));
+        inv.set(21, shulkerWith(stackOf(DIRT, 1)));
+        assertEquals(4, RefillBrain.countLeft(inv, 0, stackOf(DIRT, 1), true, false, true));
+        assertEquals(1, RefillBrain.countLeft(inv, 0, stackOf(DIRT, 1), true, false, false));
+    }
+
+    @Test
+    void plainItemsAreNotShulkers() {
+        assertEquals(null, RefillBrain.contents(stackOf(DIRT, 1)));
+        assertEquals(null, RefillBrain.contents(ItemStack.EMPTY));
     }
 }

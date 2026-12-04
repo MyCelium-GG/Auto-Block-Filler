@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Auch aus anderen Hotbar-Plätzen auffüllen (das Inventar wird immer durchsucht).",
   "autoblockrefiller.config.refillItems": "Gegenstände auffüllen",
   "autoblockrefiller.config.refillItems.desc": "Auch Gegenstände auffüllen, die per Rechtsklick verbraucht werden, wie Schneebälle, Enderperlen, Feuerwerksraketen und Knochenmehl.",
+  "autoblockrefiller.config.shulkerBoxes": "Shulkerkisten",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Wenn kein loser Stapel mehr da ist, wird aus einer Shulkerkiste in deinem Inventar nachgefüllt.",
   "autoblockrefiller.config.refillSound": "Auffüll-Geräusch",
   "autoblockrefiller.config.refillSound.desc": "Ein leises Geräusch nur für diesen Spieler, wenn ein Platz aufgefüllt wird.",
   "autoblockrefiller.config.runningLowWarning": "Hinweis bei wenig Vorrat",

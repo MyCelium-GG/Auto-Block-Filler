@@ -3,6 +3,12 @@
 All notable changes to AutoBlockRefiller are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.4.0] - Unreleased
+
+### Added
+- Refills from shulker boxes: when your inventory has no loose stack left, the refill comes out of a shulker box you carry in your inventory or hotbar. Loose stacks still go first, and only that one stack leaves the box. On by default; off with `/autoblockrefiller set shulkerBoxes false`.
+- The "Last stack" note counts the stacks waiting in your shulker boxes too.
+
 ## [1.3.0] - 2026-11-19
 
 ### Added

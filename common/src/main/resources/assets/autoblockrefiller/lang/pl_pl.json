@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Bierz też z innych slotów paska (ekwipunek jest przeszukiwany zawsze).",
   "autoblockrefiller.config.refillItems": "Uzupełniaj przedmioty",
   "autoblockrefiller.config.refillItems.desc": "Uzupełniaj też przedmioty zużywane prawym przyciskiem, jak śnieżki, perły Kresu, fajerwerki i mączkę kostną.",
+  "autoblockrefiller.config.shulkerBoxes": "Shulkery",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Gdy nie ma już luźnego stosu, uzupełnia z shulkera, którego nosisz w ekwipunku.",
   "autoblockrefiller.config.refillSound": "Dźwięk uzupełniania",
   "autoblockrefiller.config.refillSound.desc": "Cichy dźwięk tylko dla tego gracza przy uzupełnieniu slotu.",
   "autoblockrefiller.config.runningLowWarning": "Ostrzeżenie o braku",

@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "也从快捷栏其他格子补充（背包始终会搜索）。",
   "autoblockrefiller.config.refillItems": "补充物品",
   "autoblockrefiller.config.refillItems.desc": "也补充右键用掉的物品，例如雪球、末影珍珠、烟花火箭和骨粉。",
+  "autoblockrefiller.config.shulkerBoxes": "潜影盒",
+  "autoblockrefiller.config.shulkerBoxes.desc": "没有散装物品时，从你背包里携带的潜影盒中补充。",
   "autoblockrefiller.config.refillSound": "补充音效",
   "autoblockrefiller.config.refillSound.desc": "补充格子时只为该玩家播放轻微的声音。",
   "autoblockrefiller.config.runningLowWarning": "库存不足提示",

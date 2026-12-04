@@ -23,6 +23,7 @@ public final class RefillStats {
                 .bool("enabled", () -> RefillMod.enabled.get())
                 .bool("search_hotbar", () -> RefillMod.searchHotbar.get())
                 .bool("refill_items", () -> RefillMod.refillItems.get())
+                .bool("shulker_boxes", () -> RefillMod.shulkerBoxes.get())
                 .bool("refill_sound", () -> RefillMod.refillSound.get())
                 .bool("running_low_warning", () -> RefillMod.runningLowWarning.get())
                 .bool("player_toggle", () -> RefillMod.playerToggle.get())

@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Брать и из других слотов панели (инвентарь проверяется всегда).",
   "autoblockrefiller.config.refillItems": "Пополнять предметы",
   "autoblockrefiller.config.refillItems.desc": "Пополнять и предметы, которые тратятся правым кликом: снежки, жемчуг Края, фейерверки и костную муку.",
+  "autoblockrefiller.config.shulkerBoxes": "Шалкеровые ящики",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Когда свободных стаков не осталось, пополнять из шалкерового ящика в инвентаре.",
   "autoblockrefiller.config.refillSound": "Звук пополнения",
   "autoblockrefiller.config.refillSound.desc": "Тихий звук только для этого игрока при пополнении слота.",
   "autoblockrefiller.config.runningLowWarning": "Предупреждение о нехватке",

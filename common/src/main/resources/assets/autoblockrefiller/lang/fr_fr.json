@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Prendre aussi dans les autres emplacements de la barre d'action (l'inventaire est toujours fouillé).",
   "autoblockrefiller.config.refillItems": "Remplir les objets",
   "autoblockrefiller.config.refillItems.desc": "Remplir aussi les objets utilisés au clic droit, comme les boules de neige, perles de l'Ender, fusées et poudre d'os.",
+  "autoblockrefiller.config.shulkerBoxes": "Boîtes de Shulker",
+  "autoblockrefiller.config.shulkerBoxes.desc": "Quand il ne reste plus de pile libre, la recharge vient d'une boîte de Shulker que tu portes dans ton inventaire.",
   "autoblockrefiller.config.refillSound": "Son de remplissage",
   "autoblockrefiller.config.refillSound.desc": "Jouer un son discret, pour ce joueur seulement, quand un emplacement est rempli.",
   "autoblockrefiller.config.runningLowWarning": "Alerte de stock bas",

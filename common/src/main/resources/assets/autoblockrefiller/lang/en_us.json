@@ -28,6 +28,8 @@
   "autoblockrefiller.config.searchHotbar.desc": "Also take refills from other hotbar slots (the main inventory is always searched).",
   "autoblockrefiller.config.refillItems": "Refill items",
   "autoblockrefiller.config.refillItems.desc": "Also refill items used up by right-clicking, like snowballs, ender pearls, firework rockets and bone meal.",
+  "autoblockrefiller.config.shulkerBoxes": "Shulker boxes",
+  "autoblockrefiller.config.shulkerBoxes.desc": "When no loose stack is left, take the refill out of a shulker box you carry in your inventory.",
   "autoblockrefiller.config.refillSound": "Refill sound",
   "autoblockrefiller.config.refillSound.desc": "Play a quiet sound, only for that player, when a slot is refilled.",
   "autoblockrefiller.config.runningLowWarning": "Running low note",

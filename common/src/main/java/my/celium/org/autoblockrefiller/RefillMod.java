@@ -24,7 +24,8 @@ import net.minecraft.world.item.Items;
  * <p>When a right-click with a block empties the used hotbar slot (or the
  * offhand), the same kind of block is pulled from the main inventory a couple
  * of ticks later. The same goes for items used up by right-clicking, like
- * snowballs, ender pearls and firework rockets. Server-side and configurable,
+ * snowballs, ender pearls and firework rockets. When the inventory has no loose
+ * stack left, shulker boxes carried in it are the reserve. Server-side and configurable,
  * in game with {@code /autoblockrefiller}.
  *
  * <p>Only runs when Mycel is installed; the loader entrypoints check that
@@ -37,7 +38,7 @@ public final class RefillMod {
     /** Messages in each player's language (assets/autoblockrefiller/lang). */
     public static final ModLang LANG = ModLang.of("autoblockrefiller", RefillMod.class);
 
-    public static final ModMetadata META = ModMetadata.builder(ID, NAME, "1.3.0")
+    public static final ModMetadata META = ModMetadata.builder(ID, NAME, "1.4.0")
             .author("MyCelium")
             .website("https://www.curseforge.com/minecraft/mc-mods/auto-block-refiller")
             .updateUrl("https://wiki.mycelium-gg.org/updates/autoblockrefiller.json")
@@ -46,6 +47,7 @@ public final class RefillMod {
     public static ConfigValue<Boolean> enabled;
     public static ConfigValue<Boolean> searchHotbar;
     public static ConfigValue<Boolean> refillItems;
+    public static ConfigValue<Boolean> shulkerBoxes;
     public static ConfigValue<Boolean> refillSound;
     public static ConfigValue<Boolean> runningLowWarning;
     public static ConfigValue<Boolean> playerToggle;
@@ -67,6 +69,8 @@ public final class RefillMod {
                 "Also take refills from other hotbar slots (the main inventory is always searched).");
         refillItems = builder.booleanValue("refillItems", true,
                 "Also refill items used up by right-clicking, like snowballs, ender pearls, firework rockets and bone meal.");
+        shulkerBoxes = builder.booleanValue("shulkerBoxes", true,
+                "When no loose stack is left, take the refill out of a shulker box you carry in your inventory.");
         refillSound = builder.booleanValue("refillSound", true,
                 "Play a quiet sound, only for that player, when a slot is refilled.");
         runningLowWarning = builder.booleanValue("runningLowWarning", true,
