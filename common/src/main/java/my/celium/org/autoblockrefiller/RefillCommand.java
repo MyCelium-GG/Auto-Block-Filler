@@ -1,5 +1,6 @@
 package my.celium.org.autoblockrefiller;
 
+import my.celium.org.command.Arguments;
 import java.util.Locale;
 
 import com.mojang.brigadier.CommandDispatcher;
@@ -37,7 +38,7 @@ public final class RefillCommand {
     private static final ModLang L = RefillMod.LANG;
     private static final int OP = 2;
 
-    private static final SuggestionProvider<CommandSourceStack> SETTINGS = (context, builder) -> {
+    private static final SuggestionProvider<CommandSourceStack> SETTINGS = Arguments.suggest((asker, context, builder) -> {
         String typed = builder.getRemainingLowerCase();
         for (ConfigValue<?> value : RefillMod.config.values()) {
             String path = ConfigStrings.pathOf(value);
@@ -46,15 +47,15 @@ public final class RefillCommand {
             }
         }
         return builder.buildFuture();
-    };
+    });
 
-    private static final SuggestionProvider<CommandSourceStack> VALUES = (context, builder) -> {
+    private static final SuggestionProvider<CommandSourceStack> VALUES = Arguments.suggest((asker, context, builder) -> {
         ConfigValue<?> value = ConfigStrings.find(RefillMod.config, StringArgumentType.getString(context, "setting"));
         if (value instanceof ConfigValue.BooleanValue) {
             builder.suggest("true").suggest("false");
         }
         return builder.buildFuture();
-    };
+    });
 
     private RefillCommand() {
     }
@@ -69,14 +70,14 @@ public final class RefillCommand {
                 .executes(RefillCommand::status)
                 .then(Commands.literal("toggle").executes(RefillCommand::toggle))
                 .then(Commands.literal("set")
-                        .requires(source -> CommandHelper.permission(source, OP))
-                        .then(Commands.argument("setting", StringArgumentType.word()).suggests(SETTINGS)
-                                .then(Commands.argument("value", StringArgumentType.greedyString()).suggests(VALUES)
+                        .requires(CommandHelper.requires(OP))
+                        .then(Commands.argument("setting", Arguments.word()).suggests(SETTINGS)
+                                .then(Commands.argument("value", Arguments.greedyString()).suggests(VALUES)
                                         .executes(RefillCommand::set))))
                 .then(Commands.literal("reset")
-                        .requires(source -> CommandHelper.permission(source, OP))
+                        .requires(CommandHelper.requires(OP))
                         .then(Commands.literal("all").executes(RefillCommand::resetAll))
-                        .then(Commands.argument("setting", StringArgumentType.word()).suggests(SETTINGS)
+                        .then(Commands.argument("setting", Arguments.word()).suggests(SETTINGS)
                                 .executes(RefillCommand::reset)));
     }
 
