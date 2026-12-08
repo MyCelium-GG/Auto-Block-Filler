@@ -3,6 +3,14 @@
 All notable changes to AutoBlockRefiller are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.5.0] - 2026-12-08
+
+### Added
+- Minecraft 26.4 support on Fabric. Forge and NeoForge follow as soon as they support 26.4.
+
+### Changed
+- Requires Mycel 1.8.0 or newer.
+
 ## [1.4.0] - Unreleased
 
 ### Added
