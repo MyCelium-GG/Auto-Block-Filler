@@ -3,6 +3,14 @@
 All notable changes to AutoBlockRefiller are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.5.1] - 2026-12-09
+
+### Added
+- NeoForge support on Minecraft 26.4.
+
+### Changed
+- Requires Mycel 1.8.1 or newer.
+
 ## [1.5.0] - 2026-12-08
 
 ### Added

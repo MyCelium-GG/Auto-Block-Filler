@@ -38,7 +38,7 @@ public final class RefillMod {
     /** Messages in each player's language (assets/autoblockrefiller/lang). */
     public static final ModLang LANG = ModLang.of("autoblockrefiller", RefillMod.class);
 
-    public static final ModMetadata META = ModMetadata.builder(ID, NAME, "1.5.0")
+    public static final ModMetadata META = ModMetadata.builder(ID, NAME, "1.5.1")
             .author("MyCelium")
             .website("https://www.curseforge.com/minecraft/mc-mods/auto-block-refiller")
             .updateUrl("https://wiki.mycelium-gg.org/updates/autoblockrefiller.json")
