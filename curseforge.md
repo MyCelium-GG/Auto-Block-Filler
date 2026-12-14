@@ -1,46 +1,51 @@
-# AutoBlockRefiller
+![AutoBlockRefiller](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/title.png)
 
-Never run out of blocks mid-build again. When placing blocks empties your hotbar slot or offhand and you have more of that block in your inventory, a fresh stack slides into the empty slot a moment later. Snowballs, ender pearls and firework rockets refill the same way, and when your inventory runs dry, the refill comes out of a shulker box you carry.
+[![Wiki](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-wiki.png)](https://wiki.mycelium-gg.org/autoblockrefiller/)[![Get Mycel](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-mycel.png)](https://www.curseforge.com/minecraft/mc-mods/mycel)
 
-![The last oak plank is placed and a stack of 64 fills the empty hotbar slot](https://wiki.mycelium-gg.org/autoblockrefiller/img/refill-hotbar.png)
+![The inventory before and after the refill: a stack moves from the main inventory to the hotbar](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/refill-inventory.png)
 
-## Shulker box refills
+![What it does](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-what-it-does.png)
 
-- Carry a shulker box full of blocks and keep building: when no loose stack is left, the refill comes out of the box
-- Works with boxes in your inventory and your hotbar
-- Loose stacks go first, and only that one stack leaves the box
-- Turn it off with `/autoblockrefiller set shulkerBoxes false`
+#### You're building a wall, the stack in your hand runs out, and you have to stop, open your inventory and drag over the next one. AutoBlockRefiller does that for you. The moment you place the last block, a fresh stack of the same block slides into the empty slot.
 
-## Winter update
+#### It works for both hands: the hotbar slot you're using and your offhand.
 
-- Every refill gives a small puff of snowflakes and a sleigh-bell chime
-- Snowballs always refill, so snowball fights never stop
-- Turn it off with `/autoblockrefiller set winter false`
+![The last oak plank is placed and a stack of 64 fills the empty hotbar slot](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/refill-hotbar.png)
 
-## What it does
+![More than blocks](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-more-than-blocks.png)
 
-- Refills blocks, and items you use up by right-clicking: snowballs, eggs, ender pearls, rockets, bone meal, splash potions
-- Items must match exactly, and armour is never refilled
-- Takes from the main inventory first, then from your shulker boxes, and never touches armor or offhand stock
-- Covers both hands: the selected hotbar slot and the offhand
-- A note above the hotbar tells you when the last stack goes in, or when you run out
+#### Things you use up by right-clicking refill too: snowballs, eggs, ender pearls, firework rockets, bone meal and splash potions. Only exactly the same item counts, so a renamed or enchanted one is never used by mistake.
 
-![The inventory before and after the refill: a stack moves from the main inventory to the hotbar](https://wiki.mycelium-gg.org/autoblockrefiller/img/refill-inventory.png)
+![Straight from your shulker boxes](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-straight-from-your-shulker-boxes.png)
 
-## Command
+#### When your inventory has no loose stack left, the refill comes out of a shulker box you carry. Fill a box with stone bricks, keep it in your inventory and just keep building. Loose stacks are used first, and only one stack at a time leaves the box.
 
-- `/autoblockrefiller` (or `/abr`) shows every setting. Operators click a value to change it.
-- `/autoblockrefiller toggle` turns refilling off or on just for you.
-- `/autoblockrefiller set <setting> <value>` and `reset` for operators.
+![You stay in control](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-you-stay-in-control.png)
 
-## Install
+#### Armor and the items in your offhand are never taken as a refill. A note above your hotbar tells you when the last stack goes in, or when you've run out.
 
-Server side: install it on the server, or in your own game for singleplayer.
+#### If you don't want it, `/autoblockrefiller toggle` turns it off just for you. In winter, every refill also gives a small puff of snowflakes and a sleigh bell, which can be turned off.
 
-In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese.
+![Commands](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-commands.png)
 
-Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel): install it alongside this mod. Without it the game still starts, and the mod tells you in chat that Mycel is missing. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it), Java 25. On Fabric you also need Fabric API.
+- `/autoblockrefiller` or `/abr`: shows every setting. Operators click a value to change it
+- `/abr toggle`: turns refilling on or off just for you
+- `/abr set shulkerBoxes false`: leaves shulker boxes alone (operators)
+- `/abr set winter false`: no snowflakes and bells (operators)
 
-Every setting and command is on the [wiki](https://wiki.mycelium-gg.org/autoblockrefiller/).
+![How to install](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-how-to-install.png)
 
-Also from MyCelium: [BedrockPlacing](https://www.curseforge.com/minecraft/mc-mods/bedrock-placing) · [InstantXP](https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup) · [ItemHighlighter](https://www.curseforge.com/minecraft/mc-mods/item-highlighter-mod)
+#### Put AutoBlockRefiller and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, only the server needs it. In singleplayer, put it into your own game.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+#### Every detail is on the wiki.
+
+[![Wiki](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-wiki.png)](https://wiki.mycelium-gg.org/autoblockrefiller/)[![Get Mycel](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-mycel.png)](https://www.curseforge.com/minecraft/mc-mods/mycel)
+
+![More from MyCelium](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/h-more-from-mycelium.png)
+
+[![BedrockPlacing](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-bedrockplacing.png)](https://www.curseforge.com/minecraft/mc-mods/bedrock-placing)[![InstantXP](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-instantxp.png)](https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup)[![ItemHighlighter](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/main/docs/img/page/row-itemhighlighter.png)](https://www.curseforge.com/minecraft/mc-mods/item-highlighter-mod)

@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/header.svg" alt="AutoBlockRefiller" width="100%">
-</p>
+![AutoBlockRefiller](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/auto-block-refiller"><img src="https://img.shields.io/curseforge/dt/1726228?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,34 +11,81 @@
   <a href="https://github.com/MyCelium-GG/Auto-Block-Filler/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Auto-Block-Filler?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/2f643e174c03/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/autoblockrefiller/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/about-the-mod.svg)
+![The inventory before and after the refill: a stack moves from the main inventory to the hotbar](docs/img/page/refill-inventory.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/about.svg" alt="AutoBlockRefiller When placing blocks empties your hotbar slot (or offhand) and more of the same block sit anywhere in your main inventory, one full stack slides into the empty slot. Snowballs, ender pearls, firework rockets and other items you use up by right-clicking refill the same way, and when no loose stack is left, the refill comes out of a shulker box you carry. Server side, a couple of ticks later." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![Shulker box refills](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/shulker-box-refills.svg)
+You're building a wall, the stack in your hand runs out, and you have to stop, open your inventory and drag over the next one. AutoBlockRefiller does that for you. The moment you place the last block, a fresh stack of the same block slides into the empty slot.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/shulker-box-refills-box.svg" alt="Carry a shulker box, keep building: When your inventory has no loose stack left, the refill comes out of a shulker box in your inventory or hotbar. Loose stacks first: Shulker boxes are the reserve, opened only when nothing else is left. The rest stays put: Only that one stack leaves the box; everything else keeps its slot. Turn it off any time: /autoblockrefiller set shulkerBoxes false." width="100%">
+It works for both hands: the hotbar slot you're using and your offhand.
 
-![Winter update](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/winter-update.svg)
+![The last oak plank is placed and a stack of 64 fills the empty hotbar slot](docs/img/page/refill-hotbar.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/winter-update-box.svg" alt="Snowflakes and sleigh bells: Every refill gives a small puff of snowflakes and a bell chime that climbs a note each time. Snowball fights never stop: Snowballs always refill, even with refillItems off. Turn it off any time: /autoblockrefiller set winter false." width="100%">
+![More than blocks](docs/img/page/h-more-than-blocks.png)
 
-![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/behavior.svg)
+Things you use up by right-clicking refill too: snowballs, eggs, ender pearls, firework rockets, bone meal and splash potions. Only exactly the same item counts, so a renamed or enchanted one is never used by mistake.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/behavior-box.svg" alt="Triggers on right-click with a block or a usable item; checks 2 ticks later. Refills only when the used slot is actually empty (failed placements and manual swaps are respected, never overwritten). Blocks match by block; items must match exactly, so a splash potion of healing is never swapped for poison. Armour and other wearables are never refilled, so putting on a chestplate leaves your hand emp" width="100%">
+![Straight from your shulker boxes](docs/img/page/h-straight-from-your-shulker-boxes.png)
 
-![Command](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/command.svg)
+When your inventory has no loose stack left, the refill comes out of a shulker box you carry. Fill a box with stone bricks, keep it in your inventory and just keep building. Loose stacks are used first, and only one stack at a time leaves the box.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/command-box.svg" alt="Command: /autoblockrefiller, also /abr /autoblockrefiller: Every setting with its value. Operators click a value to change it. /autoblockrefiller toggle: Any player turns refilling off or on, just for themselves. /autoblockrefiller set <setting> <value>: Operators change a setting, with tab completion. /autoblockrefiller reset <setting>|all: Operators put settings back to their defaults." width="100%">
+![You stay in control](docs/img/page/h-you-stay-in-control.png)
 
-![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/anonymous-stats.svg)
+Armor and the items in your offhand are never taken as a refill. A note above your hotbar tells you when the last stack goes in, or when you've run out.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/anonymous-stats-box.svg" alt="AutoBlockRefiller sends anonymous stats (how often slots get refilled, with which blocks, and errors in its own code) to its FastStats project through Mycel. It follows Mycel's choice exactly: the one-time screen in your own game, shareStats / shareErrors in config/mycel.json on servers." width="100%">
+If you don't want it, `/autoblockrefiller toggle` turns it off just for you. In winter, every refill also gives a small puff of snowflakes and a sleigh bell, which can be turned off.
 
-![Configuration](https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/configuration.svg)
+![Commands](docs/img/page/h-commands.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/configuration-table.svg" alt="Configuration table: enabled, true, Master switch.; searchHotbar, false, Allow refills from the other hotbar slots.; refillItems, true, Also refill snowballs, ender pearls, rockets, bone meal and other used-up items.; shulkerBoxes, true, When no loose stack is left, refill from a shulker box you carry.; refillSound, true, A quiet sound, only for that player, on each refill.; runningLowWarning, true, Note above the hot" width="100%">
+- `/autoblockrefiller` or `/abr`: shows every setting. Operators click a value to change it
+- `/abr toggle`: turns refilling on or off just for you
+- `/abr set shulkerBoxes false`: leaves shulker boxes alone (operators)
+- `/abr set winter false`: no snowflakes and bells (operators)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Auto-Block-Filler/f04ae6729609/docs/img/banners/configuration-box.svg" alt="Change them in game with /autoblockrefiller, or with /mycel set autoblockrefiller <key> <value>. A config screen is available from the mod list on Forge and NeoForge." width="100%">
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put AutoBlockRefiller and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, only the server needs it. In singleplayer, put it into your own game.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/autoblockrefiller.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set autoblockrefiller`.
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Master switch. Set it to `false` and the mod does nothing at all until you flip it back. |
+| `searchHotbar` | `false` | Allow refills from the other hotbar slots. The main inventory is always searched either way. Turn this on if you keep backup stacks in your hotbar and want them used. |
+| `refillItems` | `true` | Also refill items used up by right-clicking: snowballs, eggs, ender pearls, firework rockets, bone meal and the like. They must match exactly. Off means blocks only. |
+| `shulkerBoxes` | `true` | When no loose stack is left, take the refill out of a shulker box you carry in your inventory or hotbar. Loose stacks always go first. |
+| `refillSound` | `true` | A quiet pickup sound on each refill, heard only by that player. |
+| `runningLowWarning` | `true` | A note above the hotbar when the last stack goes in, and when nothing is left to refill with. |
+| `playerToggle` | `true` | Lets every player turn refilling off for themselves with `/autoblockrefiller toggle`. |
+| `winter` | `true` | The winter update: snowflakes and a sleigh-bell chime on refills, and snowballs always refill. |
+
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
+
+AutoBlockRefiller can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. On servers it is on unless the owner sets `shareStats` and `shareErrors` to `false` in `config/mycel.json`. Nothing is sent on the very first start. [What is sent](https://wiki.mycelium-gg.org/privacy#stats-autoblockrefiller)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/autoblockrefiller/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/bedrock-placing"><img src="docs/img/page/b-bedrockplacing.png" alt="BedrockPlacing" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup"><img src="docs/img/page/b-instantxp.png" alt="InstantXP" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/item-highlighter-mod"><img src="docs/img/page/b-itemhighlighter.png" alt="ItemHighlighter" height="45"></a>
+</p>
